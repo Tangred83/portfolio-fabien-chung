@@ -66,7 +66,7 @@ const PORTFOLIO_DATA = {
           { value: "500+ → 200", label: "attributs dans le modèle de données", short: "attributs" },
           { value: "170k", label: "références actives dans le PIM" },
           { value: "9 mois", label: "de cadrage, soutenu par la direction" },
-          { value: "Sept. 2026", label: "mise en production" }
+          { value: "Oct. 2026", label: "mise en production" }
         ],
         context: "Louis Vuitton construit un PIM (Akeneo) commun au digital et aux boutiques. La difficulté tient à la diversité de l’offre : un diamant, un sac en cuir exotique, une montre et une veste n’obéissent pas aux mêmes règles, et chacun doit pourtant être décrit de façon fiable.",
         role: [
@@ -309,7 +309,7 @@ const PORTFOLIO_DATA = {
           { value: "500+ → 200", label: "attributes in the data model", short: "attributes" },
           { value: "170k", label: "active SKUs in the PIM" },
           { value: "9 months", label: "of scoping, backed by management" },
-          { value: "Sept. 2026", label: "go-live" }
+          { value: "Oct. 2026", label: "go-live" }
         ],
         context: "Louis Vuitton is building a PIM (Akeneo) shared by digital and retail. The challenge is the sheer diversity of the offer: a diamond, an exotic leather bag, a watch and a jacket follow different rules, yet each must be described reliably.",
         role: [
