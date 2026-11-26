@@ -78,7 +78,7 @@ const PORTFOLIO_DATA = {
         outcomes: [
           "Un modèle de données ramené de plus de 500 à 200 attributs, plus lisible pour les équipes qui l’alimentent.",
           "Des responsabilités claires entre marketing, industriel, DAM et retail.",
-          "Une mise en production en septembre 2026, avec un suivi de la qualité des fiches produit."
+          "Une mise en production en octobre 2026, avec un suivi de la qualité des fiches produit."
         ],
         tools: ["Akeneo", "SAP", "PLM", "DAM", "Power BI"]
       },
@@ -321,7 +321,7 @@ const PORTFOLIO_DATA = {
         outcomes: [
           "A data model cut from more than 500 to 200 attributes, easier to read for the teams who maintain it.",
           "Clear ownership across marketing, industrial, DAM and retail.",
-          "Go-live in September 2026, with ongoing monitoring of product data quality."
+          "Go-live in October 2026, with ongoing monitoring of product data quality."
         ],
         tools: ["Akeneo", "SAP", "PLM", "DAM", "Power BI"]
       },
