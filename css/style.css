@@ -950,6 +950,7 @@ body.modal-open {
 
 .media-logo {
   display: block;
+  mix-blend-mode: multiply;
   height: 1.15rem;
   width: auto;
   max-width: 6.5rem;
@@ -984,6 +985,35 @@ body.modal-open {
   height: 2.4rem;
   max-width: 14rem;
   object-position: center;
+}
+
+/* Plusieurs clients : rangée de logos */
+.media-brand-multi {
+  gap: 0.9rem;
+  align-items: center;
+}
+
+.media-brand-multi .media-logo {
+  height: 0.95rem;
+  max-width: 4.5rem;
+}
+
+.media-product.is-empty .media-brand-multi {
+  width: 84%;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1.4rem 2.2rem;
+}
+
+.media-product.is-empty .media-brand-multi .media-logo {
+  height: 1.7rem;
+  max-width: 7.5rem;
+  object-position: center;
+}
+
+.case-hero.has-product .media-product.is-empty .media-brand-multi .media-logo {
+  height: 2.3rem;
+  max-width: 10rem;
 }
 
 /* Fiche projet avec packshot : texte à gauche, produit à droite */

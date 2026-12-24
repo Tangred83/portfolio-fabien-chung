@@ -34,6 +34,7 @@ class CaseStudyModal {
     if (!this.isOpen()) this.lastFocus = document.activeElement;
     this.currentProject = project;
     this.render();
+    if (window.trackEvent) window.trackEvent('projet-' + project.id, 'Projet : ' + project.brand);
     document.body.classList.add('modal-open');
     this.modalEl.classList.add('is-active');
     this.modalEl.setAttribute('aria-hidden', 'false');
@@ -83,8 +84,8 @@ class CaseStudyModal {
           </div>
         </div>
 
-        <header class="case-hero${p.logo ? ' has-product' : ''}">
-          <div class="case-hero-media media-slot${p.logo ? ' media-product' : ''}" data-placeholder="${p.backgroundWord}">
+        <header class="case-hero${hasLogo(p) ? ' has-product' : ''}">
+          <div class="case-hero-media media-slot${hasLogo(p) ? ' media-product' : ''}" data-placeholder="${p.backgroundWord}">
             <img src="${p.image}" alt="" onerror="markEmptyMedia(this)" />
             ${productMediaExtras(p)}
           </div>
