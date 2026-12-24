@@ -34,6 +34,7 @@ class CaseStudyModal {
     if (!this.isOpen()) this.lastFocus = document.activeElement;
     this.currentProject = project;
     this.render();
+    if (window.trackEvent) window.trackEvent('projet-' + project.id, 'Projet : ' + project.brand);
     document.body.classList.add('modal-open');
     this.modalEl.classList.add('is-active');
     this.modalEl.setAttribute('aria-hidden', 'false');
