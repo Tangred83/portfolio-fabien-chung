@@ -83,8 +83,8 @@ class CaseStudyModal {
           </div>
         </div>
 
-        <header class="case-hero${p.logo ? ' has-product' : ''}">
-          <div class="case-hero-media media-slot${p.logo ? ' media-product' : ''}" data-placeholder="${p.backgroundWord}">
+        <header class="case-hero${hasLogo(p) ? ' has-product' : ''}">
+          <div class="case-hero-media media-slot${hasLogo(p) ? ' media-product' : ''}" data-placeholder="${p.backgroundWord}">
             <img src="${p.image}" alt="" onerror="markEmptyMedia(this)" />
             ${productMediaExtras(p)}
           </div>

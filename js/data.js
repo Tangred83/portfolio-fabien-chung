@@ -189,6 +189,7 @@ const PORTFOLIO_DATA = {
         category: "Entrepreneuriat",
         backgroundWord: "zoulloo",
         image: "assets/cases/zoulloo.jpg",
+        logo: "assets/logos/zoulloo.png",
         shortTitle: "Co-fonder et vendre une marketplace de freelances data",
         headline: "Co-fonder une plateforme qui met en relation les entreprises et des freelances experts de la data et de la connaissance client.",
         metrics: [
@@ -219,6 +220,12 @@ const PORTFOLIO_DATA = {
         category: "Data · Décisionnel",
         backgroundWord: "Data",
         image: "assets/cases/bi-data.jpg",
+        logos: [
+          { src: "assets/logos/invivo.png", alt: "InVivo" },
+          { src: "assets/logos/decathlon.svg", alt: "Decathlon" },
+          { src: "assets/logos/sncf.svg", alt: "SNCF" },
+          { src: "assets/logos/keyrus.png", alt: "Keyrus" }
+        ],
         shortTitle: "Construire les outils décisionnels d’InVivo, Decathlon ou SNCF",
         headline: "Cinq ans à construire des outils décisionnels et Big Data pour l’agriculture, la distribution et le transport.",
         metrics: [
@@ -500,6 +507,7 @@ const PORTFOLIO_DATA = {
         category: "Entrepreneurship",
         backgroundWord: "zoulloo",
         image: "assets/cases/zoulloo.jpg",
+        logo: "assets/logos/zoulloo.png",
         shortTitle: "Co-founding and selling a marketplace for data freelancers",
         headline: "Co-founding a platform that connects companies with freelance experts in data and customer insight.",
         metrics: [
@@ -530,6 +538,12 @@ const PORTFOLIO_DATA = {
         category: "Data · Analytics",
         backgroundWord: "Data",
         image: "assets/cases/bi-data.jpg",
+        logos: [
+          { src: "assets/logos/invivo.png", alt: "InVivo" },
+          { src: "assets/logos/decathlon.svg", alt: "Decathlon" },
+          { src: "assets/logos/sncf.svg", alt: "SNCF" },
+          { src: "assets/logos/keyrus.png", alt: "Keyrus" }
+        ],
         shortTitle: "Building decision-support tools for InVivo, Decathlon and SNCF",
         headline: "Five years building BI and Big Data tools for agriculture, retail and transport.",
         metrics: [

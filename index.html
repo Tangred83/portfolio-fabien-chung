@@ -20,11 +20,21 @@
       img.remove();
     }
 
-    /* Packshot : logo de la marque et légende posés sur le visuel. */
+    /* Packshot : logo de la marque et légende posés sur le visuel.
+       Plusieurs clients (logos) : une rangée de logos centrée. */
+    function hasLogo(p) {
+      return !!(p.logo || (p.logos && p.logos.length));
+    }
+
     function productMediaExtras(p) {
-      if (!p.logo) return '';
+      if (!hasLogo(p)) return '';
+      var list = p.logos || [{ src: p.logo, alt: p.brand }];
+      var imgs = list.map(function (l) {
+        return '<img class="media-logo" src="' + l.src + '" alt="' + l.alt + '" draggable="false">';
+      }).join('');
       var caption = p.imageCaption ? '<span class="media-caption">' + p.imageCaption + '</span>' : '';
-      return '<span class="media-brand"><img class="media-logo" src="' + p.logo + '" alt="' + p.brand + '" draggable="false"></span>' + caption;
+      var cls = list.length > 1 ? 'media-brand media-brand-multi' : 'media-brand';
+      return '<span class="' + cls + '">' + imgs + '</span>' + caption;
     }
   </script>
 </head>
